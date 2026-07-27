@@ -107,7 +107,7 @@ The forecasting model was deployed using **Streamlit**.
 
 > The Streamlit dashboard displays the model performance metrics, including R² Score, MAE, and RMSE, along with the 30-day energy consumption forecast generated using the LSTM model. It provides an interactive interface for visualizing forecast results and analyzing future energy demand.
 
-![Dashboard]([images/dashboard.png](https://github.com/ragul103/PJM_Hourly_Energy_Consumption_Forecast_Using_LSTM/blob/main/Screenshot%202026-07-27%20215623.png))
+![Dashboard](https://github.com/ragul103/PJM_Hourly_Energy_Consumption_Forecast_Using_LSTM/blob/main/Screenshot%202026-07-27%20215623.png)
 
 ---
 
@@ -115,7 +115,7 @@ The forecasting model was deployed using **Streamlit**.
 
 > Add your project summary screenshot here.
 
-![Project Summary](https://github.com/ragul103/PJM_Hourly_Energy_Consumption_Forecast_Using_LSTM/blob/main/Screenshot%202026-07-27%20215623.png)
+![Project Summary](https://github.com/ragul103/PJM_Hourly_Energy_Consumption_Forecast_Using_LSTM/blob/main/Screenshot%202026-07-27%20215643.png)
 
 ---
 
